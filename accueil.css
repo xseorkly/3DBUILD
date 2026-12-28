@@ -42,3 +42,4 @@ footer{background:#14302d;color:#fff;padding:34px 0}footer p{max-width:none;font
 .choix li,.props>div{grid-template-columns:1fr;gap:4px}.pr{grid-template-columns:1fr}.pr button{grid-column:1;grid-row:auto;justify-self:start;margin-top:6px}ol.dem>li{grid-template-columns:52px 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.menu,.v3,button{display:none}}
+.tete[hidden]{display:none}

@@ -8,4 +8,5 @@ formateur.html    ton guide, avec les quatre bilans à projeter
 ressources.html   les maquettes, les demandes à une IA, la comparaison des outils
 eleves/  prof/  fabriquer/   les fiches, les dossiers et les plans des maquettes
 telecharger/      les PDF et les fichiers pour les machines
+telecharger/maquettes/   un kit par maquette : impression 3D, découpe laser, modèle STEP
 envoi.js          à remplir seulement si tu veux recevoir les travaux dans ton Drive
