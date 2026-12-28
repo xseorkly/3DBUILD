@@ -1,0 +1,11 @@
+SI LA MACHINE SAIT DESSINER : LE SITE DE LA FORMATION
+
+Pour ouvrir le site : décompresse le dossier, puis double-clique sur index.html. Internet n'est pas nécessaire.
+Garde tous les fichiers à côté de index.html, sinon les liens ne marchent plus.
+
+index.html        la formation, pour les stagiaires
+formateur.html    ton guide, avec les quatre bilans à projeter
+ressources.html   les maquettes, les demandes à une IA, la comparaison des outils
+eleves/  prof/  fabriquer/   les fiches, les dossiers et les plans des maquettes
+telecharger/      les PDF et les fichiers pour les machines
+envoi.js          à remplir seulement si tu veux recevoir les travaux dans ton Drive

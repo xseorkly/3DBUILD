@@ -1,0 +1,33 @@
+/* Planche d'engrenages : couleurs reprises des vraies pièces (volant orange, roue 40 turquoise, contreplaqué). */
+@font-face{font-family:Lexend;font-weight:600;src:url(../../commun/lib/lexend-latin-600-normal.woff2)}
+@font-face{font-family:Lexend;font-weight:400;src:url(../../commun/lib/lexend-latin-400-normal.woff2)}
+:root{color-scheme:light;--fond:#dfece9;--encre:#14302d;--teal:#1f6b61;--orange:#d9600a;--papier:#fff;--trait:#9fb8b3}
+:root[data-theme=dark]{--fond:#0f2320;--encre:#e6f2ef;--trait:#3c5a54}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--fond:#0f2320;--encre:#e6f2ef;--trait:#3c5a54}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fond);color:var(--encre);font:16px/1.55 Lexend,Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lexend,Verdana,sans-serif;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,44px)}
+button,.lien{font:600 15px/1.2 Lexend,Verdana,sans-serif;min-height:44px;padding:8px 14px;border-radius:9px;border:2px solid var(--teal);background:#fff;color:#14302d;cursor:pointer}
+button[aria-pressed=true]{background:var(--teal);color:#fff}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.feuille{background:#fff;color:#152523;max-width:820px;margin:0 auto;padding:clamp(16px,4vw,40px)}
+.feuille h2{font-size:25px;color:var(--teal)}.feuille h3{font-size:19px;margin:0 0 6px}
+.bloc{margin:0 0 26px;break-inside:avoid}
+.bloc p,.bloc ul,.bloc ol{margin:6px 0}
+.fig{position:relative;border:1.5px solid #9fb8b3;border-radius:8px;overflow:hidden;margin:8px 0;background:#fff}
+.fig svg{display:block;width:100%;height:auto}
+.fig img{display:block;width:100%;height:auto}
+b{font-weight:600}
+.cote{display:grid;grid-template-columns:1.15fr 1fr;gap:4px 20px;align-items:center}.moyen{max-width:600px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{border:1.5px solid #6f8d87;padding:6px;text-align:center;font-size:16px}
+th{background:#e3f0ed;font-weight:600}
+.regles{background:#ffe9d6;border-radius:8px;padding:12px 16px}
+.regles ul{padding-left:20px}
+@page{size:A4;margin:9mm 11mm}
+@media print{body{background:#fff;font-size:10.5pt}.feuille{max-width:none;padding:0}.ecran{display:none!important}.saut{break-before:page}.cote{grid-template-columns:1.15fr 1fr!important}.moyen{max-width:125mm}.bloc{margin-bottom:11px}}
+@media(max-width:560px){.cote{grid-template-columns:1fr}th,td{font-size:14px;padding:5px 3px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#geste{margin:10px 0 0;font-size:15px}

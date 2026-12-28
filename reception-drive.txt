@@ -1,0 +1,26 @@
+// À coller dans Extensions > Apps Script, depuis une feuille Google.
+// Puis : Déployer > Nouveau déploiement > Application web > Accès : tout le monde.
+const CODE = "ZESE2027";
+
+function doPost(e) {
+  const verrou = LockService.getScriptLock();
+  verrou.waitLock(20000);
+  try {
+    const d = JSON.parse(e.postData.contents);
+    if (d.code !== CODE) return ContentService.createTextOutput("refus");
+    const classeur = SpreadsheetApp.getActiveSpreadsheet();
+    const nom = String(d.atelier).replace(/[\[\]*\/\\?:]/g, "").trim().slice(0, 90);
+    const feuille = classeur.getSheetByName(nom) || classeur.insertSheet(nom);
+    if (feuille.getLastRow() === 0) feuille.appendRow(["Reçu le", "Groupe", "Question", "Réponse"]);
+    const lignes = d.reponses.map(r => [new Date(), texte(d.groupe), texte(r[0]), texte(r[1])]);
+    feuille.getRange(feuille.getLastRow() + 1, 1, lignes.length, 4).setValues(lignes);
+    return ContentService.createTextOutput("ok");
+  } finally {
+    verrou.releaseLock();
+  }
+}
+
+// L'apostrophe empêche une réponse d'être lue comme une formule.
+function texte(v) {
+  return "'" + String(v || "").slice(0, 5000);
+}
